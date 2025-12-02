@@ -1,0 +1,22 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+body{
+  background-color: lightgrey;
+}
+.strom{
+  background-color: white;
+  display: inline-block;
+  border: 1px solid black;
+  padding: 10px;
+  margin:10px;
+  vertical-align: top;
+  height: 500px;
+}
+.popis{
+  display: inline-block;
+}
+.nazev{
+  font-weight: bold;
+}

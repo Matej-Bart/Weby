@@ -1,0 +1,141 @@
+html,body{
+    margin:0;
+    padding: 0;
+    height: 100%;
+}
+body{
+    background-color: gray;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    min-height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: #2E2E2E;
+}
+a{
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: all 1s;
+}
+.menu a h2:hover{
+    color: #2E2E2E;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+#pepa{
+    width: 100%;
+    max-width: 1000px;
+    display:block;
+    border-radius: 10px;
+    margin: auto;
+}
+h1{
+    text-align: center;
+    background-color: #2E2E2E;
+    color: #FFFFFF;
+    margin-top: 0;
+    border: solid #FFFFFF;
+    border-radius: 10px;
+}
+section{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+img{
+    max-height: 500px;
+    margin: auto;
+    border-radius: 10px;
+}
+h2{
+    color: #FFFFFF;
+    background-color: #2E2E2E;
+    text-align: center;
+    margin:0;
+    border: solid black;
+    border-radius: 10px;
+}
+a h2{
+    border: none;
+}
+li{
+    font-size:x-large ;
+}
+.btn{
+    display: block;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #2E2E2E;
+    transition: all 1s;
+    padding: 12px;
+}
+.btn:hover{
+    background-color: #FFFFFF;
+    color: #2E2E2E;
+}
+.ja{
+    display: flex;
+    flex-direction: row;
+    margin: 50px;
+}
+h3{
+    color: #FFFFFF;
+    margin-right:20px;
+}
+.article {
+    display: flex;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+}
+p{
+    margin-left: 10px;
+    font-size: x-large;
+    max-width: 500px;
+    min-width: 200px;
+}
+@media (max-width: 800px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .article {
+                padding: 24px;
+            }
+            
+            h1 {
+                font-size: 32px;
+            }
+            
+            h2 {
+                font-size: 24px;
+            }
+            #pepa{
+                display: none;
+            }
+            .menu {
+            flex-direction: column;
+            height: 100%;
+            border-radius: 10px;
+            }
+            .menu a{
+                height: 33%;
+            }
+            img{
+                max-width: 100%;
+            }
+            section{
+                flex-direction: column;
+            }
+            .article{
+                flex-direction: column;
+            }
+            .ja{
+                flex-direction: column;
+            }
+        }

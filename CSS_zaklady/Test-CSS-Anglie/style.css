@@ -1,0 +1,155 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+html {
+  height: 100%;
+  width: 100%;
+}
+
+/* Obecná pravidla */
+body {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  margin: 3px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Hlavička */
+header {
+  position: relative;
+  height: 250px;
+  border: 3px solid black;
+  margin: 3px;
+  text-align: center;
+}
+
+header img {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  right: 3px;
+  width: calc(100% - 6px);
+  height: 250px;
+  opacity: 0.3;
+}
+
+header h1, header h2, header p {
+  position: relative;
+  text-align: end;
+  z-index: 2;
+  margin: 3px;
+  padding: 3px;
+}
+header p{
+  text-align:block;
+}
+
+header h1 {
+  font-size: 50px;
+  color: red;
+}
+header h2{
+  color: blue;
+}
+
+/* Navigace */
+nav {
+  width: 200px;
+  border: 3px solid black;
+  display: block;
+  float: left;
+  position: fixed;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+nav li {
+  padding: 3px;
+  border: 3px solid black;
+  margin: 3px;
+  text-align: center;
+  background-color: blue;
+}
+
+nav li:hover {
+  background-color: red;
+  color: white;
+}
+
+/* Hlavní obsah */
+#obsah {
+  text-align: center;
+}
+
+main {
+  width: 1200px;
+  margin-left: auto;
+  border: 3px solid black;
+  padding: 3px;
+}
+
+section {
+  margin: 3px;
+  padding: 3px;
+}
+
+section h1 {
+  font-style: italic;
+  text-align: center;
+  position: relative;
+}
+
+/* Vlajka u nadpisů sekcí */
+section h1:hover::before,
+section h1:hover::after {
+  content: '🏴󠁧󠁢󠁥󠁮󠁧󠁿';
+  display: inline-block;
+  margin: 0 10px;
+}
+
+/* Sekce Název - speciální formátování */
+#nazev p {
+  display: inline-block;
+  width: 32%;
+  vertical-align: top;
+  margin: 3px;
+  padding: 3px;
+}
+
+/* Sekce Geografie - obrázek */
+#geografie img {
+  width: 300px;
+  height: 400px;
+  margin-left: 20px;
+  float: right;
+}
+
+/* Patička */
+footer {
+  border: 3px solid black;
+  margin: 3px;
+  padding: 3px;
+  text-align: center;
+  background-color: blue;
+}
+
+/* Zarovnání textu v odstavcích */
+p {
+  text-align: justify;
+}
+
+/* Nadpisy zarovnané na střed */
+h1, h2 {
+  text-align: center;
+}

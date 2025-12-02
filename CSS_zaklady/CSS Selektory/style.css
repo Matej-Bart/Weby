@@ -1,0 +1,35 @@
+header>h1{
+    color: red;
+    text-align: center;
+}
+header>p{
+    color: gray;
+    font-style: italic;
+}
+.nav-item{
+    background-color: bisque;
+    list-style-type: none;
+}
+.special{
+    background-color: blueviolet;
+}
+.highlight{
+    background-color:rebeccapurple ;
+    font-weight: bold;
+    color: blue;
+}
+.note{
+    background-color: azure;
+}
+#first-article{
+    background-color: green;
+}
+.emphasize{
+    color: aqua;
+}
+th,td{
+    border: 3px solid black;
+}
+table{
+    border-collapse: collapse;
+}

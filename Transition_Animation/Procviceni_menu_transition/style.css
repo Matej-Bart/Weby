@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+.menu {
+  background: #333;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 1s;
+}
+
+.menu li {
+  margin: 0 15px;
+  display: block;
+  margin: 10px 10px;
+  text-align: center;
+}
+.menu a:hover{
+  background-color: white;
+  color: #333;
+}
+.menu li:hover{
+  transform: translateY(8px);
+}

@@ -1,0 +1,39 @@
+html {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: white;
+}
+table {
+  border-collapse: collapse;
+}
+td,th {
+  border: 1px solid white;
+  padding: 2px 4px;
+}
+p{
+  font-family: Georgia,serif;
+  font-size: 10pt;
+  color: whitesmoke;
+}
+h1,h2,h3{
+  color: gold;
+  font-family:Calibri, sans-serif ;
+}
+a{
+  color: tomato;
+}
+#uvod{
+  font-variant: small-caps;
+}
+.kroky{
+  font-size: small;
+  font-style: italic;
+}
+ul a,ol a{
+  font-style: italic;
+  font-weight: bold;
+}
+ul>li{
+  font-weight: bold;
+}

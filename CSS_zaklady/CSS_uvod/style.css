@@ -1,0 +1,34 @@
+h1{
+    color:rgb(187, 31, 31);
+    background:#abe2ab
+}
+p{
+     font-family:'Times New Roman';
+     font-style: italic;
+     font-weight: bolder;
+     font-size: rem;
+    }
+body{
+    font-size: 20px;
+}
+*{
+    color: #abe2ab;
+}
+.kurziva{
+    font-style: italic;
+    color: blueviolet;
+}
+#special{
+    text-decoration: underline;
+    color: gold;
+    background-color: brown;
+}
+.modra{
+    color: blue;
+}
+h1.modra{
+    font-size: 50px;
+}
+div p{
+    color: gray;
+}
